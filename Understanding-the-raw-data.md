@@ -21,15 +21,22 @@
 - Shipping Zip Code
 - Billing Zip Code
     - Tied to the credit card.  
+- Gift Box
+    - Just packaging style for shipping.   **DROP - INSIGNIFICANT
+- Gift Tin
+    - Just packaging style for shipping.   **DROP - INSIGNIFICANT
 
 - Cookie Variety's Ordered per row:
     - Do-si-dos
     - Samoas
-    - Savannah Smiles
+    - Savannah Smiles (Discontinued after 2019)
+    - Lemon-Ups (Replaced Savannah Smiles in 2020 as the new lemon variety)
     - Girl Scout S'mores
     - Tagalongs
     - Thin Mints
     - Toffee-tastic
     - Trefoils
+    - Adventurefuls (new cookie introduced in 2022)
     - Total packages (Including or Excluding Donation)  **NEED TO DROP - INCONSISTENT AMONG DATASETS
     - Donation _(For groups in need or military, first responders, etc)_
+
