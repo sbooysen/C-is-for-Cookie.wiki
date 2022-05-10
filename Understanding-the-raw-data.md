@@ -1,3 +1,21 @@
+## 2019 Summary:  
+
+No Frills, Pre-pandemic
+
+## 2020 Summary:  
+
+Sales ended as pandemic was beginning, so no major covid impacts.  Council reported this as their best year ever.
+
+## 2021 Summary:  
+
+Pandemic.  Cookie Booths reduced.  Many troops and girls were opting out of cookie sales out of safety.  Reduction of in-person sales, and likely increase of no-contact home delivery and shipping.
+
+## 2022 Summary:  
+
+"Post" pandemic.   Booths still reduced as businesses were still trying to be safe.  Expected increase of online sales due to new way of life.
+
+## Data Column explanation:  
+
 - Girl
     - Unique Identifier for each individual girl
     - Girls enter and exit Girl Scouts often, so scouts will not always be in all datasets
@@ -29,14 +47,15 @@
 - Cookie Variety's Ordered per row:
     - Do-si-dos
     - Samoas
-    - Savannah Smiles (Discontinued after 2019)
-    - Lemon-Ups (Replaced Savannah Smiles in 2020 as the new lemon variety)
+    - Savannah Smiles _(Discontinued after 2019)_
+    - Lemon-Ups _(Replaced Savannah Smiles in 2020 as the new lemon variety)_
     - Girl Scout S'mores
     - Tagalongs
     - Thin Mints
     - Toffee-tastic
     - Trefoils
-    - Adventurefuls (new cookie introduced in 2022)
-    - Total packages (Including or Excluding Donation)  **NEED TO DROP - INCONSISTENT AMONG DATASETS
+    - Adventurefuls _(new cookie introduced in 2022)_
+    - Total packages _(Including or Excluding Donation)_  **NEED TO DROP - INCONSISTENT AMONG DATASETS
     - Donation _(For groups in need or military, first responders, etc)_
+
 
