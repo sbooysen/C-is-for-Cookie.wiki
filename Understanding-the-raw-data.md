@@ -1,20 +1,20 @@
-## 2019 Summary:  
+## 2019 Summary 
 
 No Frills, Pre-pandemic
 
-## 2020 Summary:  
+## 2020 Summary
 
 Sales ended as pandemic was beginning, so no major covid impacts.  Council reported this as their best year ever.
 
-## 2021 Summary:  
+## 2021 Summary
 
 Pandemic.  Cookie Booths reduced.  Many troops and girls were opting out of cookie sales out of safety.  Reduction of in-person sales, and likely increase of no-contact home delivery and shipping.
 
-## 2022 Summary:  
+## 2022 Summary
 
 "Post" pandemic.   Booths still reduced as businesses were still trying to be safe.  Expected increase of online sales due to new way of life.
 
-## Data Column explanation:  
+## Data Column explanation
 
 - Girl
     - Unique Identifier for each individual girl
