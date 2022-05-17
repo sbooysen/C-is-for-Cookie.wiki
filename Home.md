@@ -1,5 +1,7 @@
 ![dc](https://github.com/sbooysen/Final-Project-Data/blob/catsdatabase/Images/logo-digitalcookie.jpg)![hn](https://github.com/sbooysen/Final-Project-Data/blob/catsdatabase/Images/logo-hornetsnest.png)
 
+# Hornet's Nest Digital Cookie Pandemic Impact
+
 TABLE OF CONTENTS
 
 1. [Git Commands](https://github.com/sbooysen/Final-Project-Data/wiki/Git-Hub-Reminders)
