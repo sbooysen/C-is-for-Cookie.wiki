@@ -2,7 +2,12 @@ Welcome to the Final-Project-Data wiki!
 
 TABLE OF CONTENTS
 
-1. Git Commands
-1. [Understanding the Data](https://github.com/sbooysen/Final-Project-Data/wiki/Understanding-the-raw-data)
-
+1. [Git Commands](https://github.com/sbooysen/Final-Project-Data/wiki/Git-Hub-Reminders)
+2. [Understanding the Data](https://github.com/sbooysen/Final-Project-Data/wiki/Understanding-the-raw-data)
+3. Project Segment README's
+    - [Segment One](https://github.com/sbooysen/Final-Project-Data/wiki/Segment-1-README)
+    - [Segment Two](https://github.com/sbooysen/Final-Project-Data/wiki/Segment-2-README)
+    - [Segment Three](https://github.com/sbooysen/Final-Project-Data/wiki/Segment-3-README)
+    - [Segment Four](https://github.com/sbooysen/Final-Project-Data/wiki/Segment-4-README)
+4. 
 
