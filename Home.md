@@ -1,4 +1,4 @@
-![hn](https://github.com/sbooysen/Final-Project-Data/blob/catsdatabase/Images/logo-hornetsnest.png) ![dc](https://github.com/sbooysen/Final-Project-Data/blob/catsdatabase/Images/logo-digitalcookie.jpg)
+![dc](https://github.com/sbooysen/Final-Project-Data/blob/catsdatabase/Images/logo-digitalcookie.jpg)![hn](https://github.com/sbooysen/Final-Project-Data/blob/catsdatabase/Images/logo-hornetsnest.png)
 
 TABLE OF CONTENTS
 
