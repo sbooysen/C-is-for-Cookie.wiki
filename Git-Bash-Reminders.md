@@ -6,12 +6,16 @@
 5. Deploy for final testing
 6. Merge your code
 
-**GIT BASH COMMANDS**
 
-- Create Branch:          `git checkout -b <branch-name>`
-- Go back to Main:     `git checkout main`
-- Go to your branch:     `git checkout <branch-name>`
-- Push changes to your branch:  `git push --set-upstream origin <branch-name>`
+**BRANCH AND MERGE**
+
+- List all branches available in the repository:  `git branch`
+- Create a new branch:  `git branch [branch name]`
+- Create a new branch and check it out:   `git checkout -b [branch name]`
+- Delete a branch:  `git branch -d [branch name]`
+- Check out a specific branch:  `git checkout [branch name]`
+- Merge specified branch to current branch:  `git merge [branch name]`
+- Push changes to your branch:   `git push --set-upstream origin <branch-name>`
 
 **CREATE AND INITIALIZE**  
 
@@ -33,3 +37,11 @@
 - Unstage a file without changing working directory:  `git reset [file]`
 - Undo all commits after specific commit mentioned:  `git reset [commit]`
 - Discard all history and go back to specific commit:  `git reset --hard [commit]`
+
+**LOGS AND REVIEW**
+
+- List the version history for current branch:  `git log`
+- Show versions of a specific file:   `git log -follow [file]`
+- Show content change and metadata status of a commit:  `git show [commit]`
+
+
