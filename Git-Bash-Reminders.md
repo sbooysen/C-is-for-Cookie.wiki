@@ -44,4 +44,12 @@
 - Show versions of a specific file:   `git log -follow [file]`
 - Show content change and metadata status of a commit:  `git show [commit]`
 
+**REMOTE UPDATE AND SHARE**
+
+- Connect local repository to remove server:  `git remote add [variable name] [URL]`
+- Send branch commits to your remote server:  `git push [variable name] [branch name]`
+- Push to newly created branch:  ` git push --set-upstream [variable name] [branch name]` or `git push -u origin [branch name]`
+- Send committed changes of master branch to your remote repository:  `git push [variable name] master`
+- Push all branches to your remote repository:  `git push -all [variable name]`
+- Fetch and merge changes from remote server to working directory:  `git pull [repository link]`
 
