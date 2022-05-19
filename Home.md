@@ -4,7 +4,7 @@
 
 TABLE OF CONTENTS
 
-1. [Git Commands](https://github.com/sbooysen/Final-Project-Data/wiki/Git-Hub-Reminders)
+1. [Git Bash Commands](https://github.com/sbooysen/Final-Project-Data/wiki/Git-Hub-Reminders)
 2. [Understanding the Data](https://github.com/sbooysen/Final-Project-Data/wiki/Understanding-the-raw-data)
 3. Project Segment README's
     - [Segment One](https://github.com/sbooysen/Final-Project-Data/wiki/Segment-1-README)
