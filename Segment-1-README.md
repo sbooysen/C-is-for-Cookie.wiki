@@ -1,6 +1,6 @@
 # Final-Project-Data
 
-# Technologies Used
+## Technologies Used
 * Excel
 * Postgress13/PGAdmin 4
 * Pandas with Jupyter Notebook
