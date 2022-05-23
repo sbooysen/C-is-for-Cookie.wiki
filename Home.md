@@ -1,10 +1,10 @@
-![dc](https://github.com/sbooysen/Final-Project-Data/blob/catsdatabase/Images/logo-digitalcookie.jpg)![hn](https://github.com/sbooysen/Final-Project-Data/blob/catsdatabase/Images/logo-hornetsnest.png)
+![dc](https://github.com/sbooysen/Final-Project-Data/blob/main/Images/logos/logo-digitalcookie.jpg)![hn](https://github.com/sbooysen/Final-Project-Data/blob/main/Images/logos/logo-hornetsnest.png)
 
 # Hornets' Nest Digital Cookie Pandemic Impact
 
 TABLE OF CONTENTS
 
-1. [Git Bash Commands](https://github.com/sbooysen/Final-Project-Data/wiki/Git-Hub-Reminders)
+1. [Git Bash Commands](https://github.com/sbooysen/Final-Project-Data/wiki/Git-Bash-Reminders)
 2. [Understanding the Data](https://github.com/sbooysen/Final-Project-Data/wiki/Understanding-the-raw-data)
 3. Project Segment README's
     - [Segment One](https://github.com/sbooysen/Final-Project-Data/wiki/Segment-1-README)
