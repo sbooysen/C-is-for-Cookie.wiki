@@ -19,7 +19,7 @@ Pandemic.  Cookie Booths were drastically reduced out of safety for the girls an
 
 "Post" pandemic.   Booths still reduced as businesses were still trying to be safe.  Expected increase of online sales due to new way of life.  HOWEVER, major impact to cookie production due to supply chain issues, including the new cookie being introduced, Adventurefuls, and Samoas, a core popular cookie.
 
-## Raw Data Column explanation:  Cookie Sales 2019, 2020, 2021, 2022
+## Cookie Sales Raw Data explanation
 
 - Girl:
     - Unique Identifier for each individual girl to protect personal data
@@ -62,4 +62,4 @@ Pandemic.  Cookie Booths were drastically reduced out of safety for the girls an
     - Total packages _(Including or Excluding Donation)_  **NEED TO DROP - INCONSISTENT AMONG DATASETS
     - Donation _(For groups in need or military, first responders, etc.  To be considered a "flavor")_
 
-
+## Service Unit Raw Data explanation
