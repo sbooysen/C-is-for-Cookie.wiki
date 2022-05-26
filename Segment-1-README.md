@@ -25,7 +25,11 @@ Postgress will be used to clean and merge the data. Excel will be used to organi
 Postgress will be used for housing our database while we store our data in GitHub.
 
 ## Machine Learning
-Supervised learning with Logistic Regression.
+Supervised learning with Logistic and Linear Regression.
+
+The first run of a linear regression model was to test for median income in relation to cookie sales:
+
+Preliminary analysis shows that median income is not a predictor for overall individual sales. Scouts are just as likely to sell the same number of boxes regardless of income area.
 
 ## Dashboard
 Along with our Tableau graphs, we’ll be using D3 and Leaflet to display our data on an interactive map. It will be hosted in a PowerPoint.
